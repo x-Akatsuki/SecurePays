@@ -1,3 +1,4 @@
+
 const User =  require("../model/user")
 const disposableEmailDomains =  require("disposable-email-domains")
 const bcrypt =  require("bcrypt")
@@ -163,5 +164,4 @@ const verifyUser = async(req,res) => {
     }
 
 }
-
 module.exports = {loginUser,verifyUser}

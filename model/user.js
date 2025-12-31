@@ -1,7 +1,7 @@
-const mongoose = require("mongoose")
+const  mongoose = require("mongoose");
 
 const baseSchema = new mongoose.Schema({
-    firstName:{
+         firstName:{
         type:String,
         required:false
     },
@@ -41,24 +41,25 @@ const baseSchema = new mongoose.Schema({
         type:Boolean,
         required:false,
         default:false
-    }, 
+    },
     kyc_verified:{
         type:Boolean,
         required:false,
         default:false
     },
-     service:{
+    service:{
         type:Boolean,
         required:false,
         default:true
     },
     role:{
         type:String,
-        require:false,
+        required:false,
         enum:["superadmin","admin"],
         default:"admin"
     }
 },{timestamps:true})
 
-const User = mongoose.model("user",baseSchema)
+const User = mongoose.model("users",baseSchema)
+
 module.exports = User

@@ -1,3 +1,4 @@
+
 const mongoose = require("mongoose")
 require("dotenv").config()
 
@@ -6,3 +7,4 @@ const connectDb = async() => {
    console.log("Connected to MongoDb")
 }
 module.exports = connectDb
+
