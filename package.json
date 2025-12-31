@@ -2,13 +2,13 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/x-Akatsuki/Backend#readme",
+  "homepage": "https://github.com/x-Akatsuki/SecurePays#readme",
   "bugs": {
-    "url": "https://github.com/x-Akatsuki/Backend/issues"
+    "url": "https://github.com/x-Akatsuki/SecurePays/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/x-Akatsuki/Backend.git"
+    "url": "git+https://github.com/x-Akatsuki/SecurePays.git"
   },
   "license": "MIT",
   "author": "Karan",
